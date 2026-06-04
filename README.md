@@ -1,18 +1,19 @@
-# YouTube 内容：AI 编程代理演讲
+# AI 编程代理文章
 
-> 收录 Lucas Meyer 和 Mario 关于 AI 编程代理的演讲与技术思考
+> 收录关于 AI 编程代理的演讲与技术思考
 
 ## 内容目录
 
 ```
-youtube-content/
+.
 ├── lucas-meyer-pi-coding-agent-zh.md      ← Lucas Meyer 中文总结
-├── lucas-meyer-pi-coding-agent.md           ← Lucas Miller 完整 transcript
+├── lucas-meyer-pi-coding-agent.md           ← Lucas Meyer 完整 transcript
 ├── mario-build-my-own-coding-agent-tessel.md    <- Mario Tessel 演讲完整 transcript
-└── mario-reflections-on-coding-agents-zh.md    <- Mario 中文总结
+├── mario-reflections-on-coding-agents-zh.md    <- Mario 中文总结
+└── README.md
 ```
 
-## 演讲简介
+## 文章简介
 
 ### 1. Lucas Meyer - PI 编程代理最佳实践
 
@@ -57,4 +58,5 @@ youtube-content/
 
 ---
 
-*本地目录：~/Desktop/youtube-content/*
+*GitHub Pages: https://rnben.github.io/coding-agents-articles/*
+*GitHub Repo: https://github.com/rnben/coding-agents-articles*
